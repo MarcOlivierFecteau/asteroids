@@ -1,5 +1,7 @@
 # Asteroids
 
+Check out the course [here](https://www.boot.dev/courses/build-asteroids-python).
+
 ## Prerequisites
 
 To use this project, the following are required:
